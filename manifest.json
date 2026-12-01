@@ -1,0 +1,17 @@
+{
+  "name": "ArabP2P",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "arabp2p",
+      "name": "ArabP2P",
+      "description": "ArabP2P scraper",
+      "version": "1.0.0",
+      "author": "you",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/arabp2p.js",
+      "enabled": true,
+      "formats": ["torrent"]
+    }
+  ]
+}-
